@@ -21,6 +21,12 @@ npcs:
     You enjoy retelling tales of old just as much as you love serving ale and mead.
 ```
 
+## Placeholders
+PlaceholderAPI placeholders will also be parsed in your prompts if you want to use them. For example:
+```
+"...if player has less than 5 kills you don't trust them. %player_name% has %player_kills% kills..."
+```
+
 ## Chat Colors
 You can customize the chat colors with [MiniMessage formatting](https://docs.advntr.dev/minimessage/format.html) in `ArchGPT/lang/styles.yml`.
 
