@@ -6,7 +6,7 @@ default_prompt: You reside in a server named ArchForge. It is a medieval landsca
 ```
 
 ## NPC Prompts
-These prompts in `config.yml` are specific to each NPC. This is where you enter information about their character, backstory, personality, or anything you want them to know.
+These prompts in `config.yml` are specific to each NPC. This is where you enter information about their character, backstory, personality, or anything you want them to know. The prompts are assigned to already existing NPCs you've made with Citizens, make sure the name matches.
 Here are some examples from my server:
 ```
 npcs:
