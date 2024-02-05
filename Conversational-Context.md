@@ -1,6 +1,4 @@
 ## Environmental Context
-
-### Location Overview
 NPCs are provided with detailed environmental context, allowing NPCs to share information about the player's surroundings. Here's a breakdown:
 
 * **Time of Day**<br>
